@@ -4,7 +4,7 @@ A dice-rolling web app that uses a simulated quantum circuit (Qiskit) to pick th
 
 Video Explanation!! --> https://youtu.be/miH7nzgreCc?si=YipZb-JdlxDPnIvm
 
-Live demo: https://quantum-dice-uqfeel88g6hwdrjpqkk82x.streamlit.app/
+Live demo! --> https://quantum-dice-uqfeel88g6hwdrjpqkk82x.streamlit.app/
 
 ## How to run it on your computer
 
